@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-27T03:07:50.981754+00:00",
+  "generated_at": "2026-12-27T03:09:01.027386+00:00",
   "ttl_seconds": 120,
   "visibility": "public_aggregates",
   "detail_available": false,
@@ -75,7 +75,7 @@
   "workflows": [],
   "task_summary": {
     "schema": "tasks-public-1",
-    "generated_at": "2026-12-27T03:07:50.981754+00:00",
+    "generated_at": "2026-12-27T03:09:01.027386+00:00",
     "ttl_seconds": 21600,
     "authority": "project TASKS",
     "partial": true,
@@ -85,13 +85,13 @@
     "visibility": "private",
     "proposal_count": 13,
     "today_complete": false,
-    "stale_rows": 6,
+    "stale_rows": 4,
     "missing_sources": [],
     "missing_source_count": 5
   },
   "inbox_summary": {
     "schema": "inbox-summary-1",
-    "generated_at": "2026-12-27T03:07:50.981754+00:00",
+    "generated_at": "2026-12-27T03:09:01.027386+00:00",
     "ttl_seconds": 120,
     "detail_available": false,
     "channels": {
@@ -111,13 +111,13 @@
       }
     }
   },
-  "failed_visual_count": 14,
+  "failed_visual_count": 15,
   "rostok": {
     "published_today": 0,
     "daily_limit": 2,
     "unresolved": 0,
     "next_slot": null,
-    "queue": 1,
+    "queue": 2,
     "total_published": 154
   },
   "publication_unresolved": 0,
