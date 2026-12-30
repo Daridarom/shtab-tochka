@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T13:05:09.844597+00:00",
+  "generated_at": "2026-12-30T13:06:16.861225+00:00",
   "ttl_seconds": 120,
   "visibility": "public_aggregates",
   "detail_available": false,
@@ -20,8 +20,8 @@
     {
       "id": "telegram",
       "title": "Telegram",
-      "level": "ok",
-      "detail": "Проверка пройдена"
+      "level": "error",
+      "detail": "Обнаружена ошибка"
     },
     {
       "id": "max",
@@ -75,7 +75,7 @@
   "workflows": [],
   "task_summary": {
     "schema": "tasks-public-1",
-    "generated_at": "2026-12-30T13:05:09.844597+00:00",
+    "generated_at": "2026-12-30T13:06:16.861225+00:00",
     "ttl_seconds": 21600,
     "authority": "project TASKS",
     "partial": true,
@@ -91,7 +91,7 @@
   },
   "inbox_summary": {
     "schema": "inbox-summary-1",
-    "generated_at": "2026-12-30T13:05:09.844597+00:00",
+    "generated_at": "2026-12-30T13:06:16.861225+00:00",
     "ttl_seconds": 120,
     "detail_available": false,
     "channels": {
@@ -104,14 +104,14 @@
       },
       "max": {
         "read_ok": true,
-        "total": 2220,
-        "last_24h": 34,
+        "total": 2226,
+        "last_24h": 40,
         "last_message_at": null,
         "attention_count": 34
       }
     }
   },
-  "failed_visual_count": 6,
+  "failed_visual_count": 7,
   "rostok": {
     "published_today": 0,
     "daily_limit": 2,
