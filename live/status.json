@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-28T15:27:48.808892+00:00",
+  "generated_at": "2026-12-30T12:31:50.850808+00:00",
   "ttl_seconds": 120,
   "visibility": "public_aggregates",
   "detail_available": false,
@@ -75,7 +75,7 @@
   "workflows": [],
   "task_summary": {
     "schema": "tasks-public-1",
-    "generated_at": "2026-12-28T15:27:48.808892+00:00",
+    "generated_at": "2026-12-30T12:31:50.850808+00:00",
     "ttl_seconds": 21600,
     "authority": "project TASKS",
     "partial": true,
@@ -91,7 +91,7 @@
   },
   "inbox_summary": {
     "schema": "inbox-summary-1",
-    "generated_at": "2026-12-28T15:27:48.808892+00:00",
+    "generated_at": "2026-12-30T12:31:50.850808+00:00",
     "ttl_seconds": 120,
     "detail_available": false,
     "channels": {
@@ -104,20 +104,20 @@
       },
       "max": {
         "read_ok": true,
-        "total": 2186,
-        "last_24h": 19,
+        "total": 2196,
+        "last_24h": 10,
         "last_message_at": null,
         "attention_count": 34
       }
     }
   },
-  "failed_visual_count": 7,
+  "failed_visual_count": 4,
   "rostok": {
-    "published_today": 2,
+    "published_today": 0,
     "daily_limit": 2,
     "unresolved": 0,
     "next_slot": null,
-    "queue": 1,
+    "queue": 0,
     "total_published": 158
   },
   "publication_unresolved": 0,
